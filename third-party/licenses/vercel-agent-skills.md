@@ -1,9 +1,9 @@
 # Vercel Agent Skills licence declaration
 
-The [root README at the recorded revision](https://github.com/vercel-labs/agent-skills/blob/063bee94c3f4df8453406c830b0a7df0f2860278/README.md) declares:
+The root README declares MIT at the [React Best Practices revision](https://github.com/vercel-labs/agent-skills/blob/063bee94c3f4df8453406c830b0a7df0f2860278/README.md) and [Web Design Guidelines revision](https://github.com/vercel-labs/agent-skills/blob/5a37a6329fbad3666c3207392a6a7c0110e92efb/README.md).
 
 > ## License
 >
 > MIT
 
-That revision does not contain a separate root LICENSE file. The React skill also declares MIT in its frontmatter and retains Vercel Engineering attribution. The web-design-guidelines skill retains its upstream author metadata. These notices describe the copied skills from this repository, not unrelated Vercel packages.
+The React skill declares MIT in its frontmatter and retains Vercel Engineering attribution. The web-design-guidelines skill retains its upstream author metadata.

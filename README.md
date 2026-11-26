@@ -86,6 +86,9 @@ Original skills:
 - [`hexagonal-architecture`](skills/hexagonal-architecture/SKILL.md)
 - [`personal-skill-library`](skills/personal-skill-library/SKILL.md)
 - [`python-quality`](skills/python-quality/SKILL.md)
+- [`defensive-security-audit`](skills/defensive-security-audit/SKILL.md) for pre-release website checks, including [AI and LLM controls](skills/defensive-security-audit/references/AI-AND-LLM.md) and [website and infrastructure controls](skills/defensive-security-audit/references/website-controls.md).
+
+The defensive audit uses coverage planning and evidence-based reporting adapted from [Cloudflare’s security audit skill](https://github.com/cloudflare/security-audit-skill/tree/c1c8a8c1471069fb0e188eeaff69b8e8db6564a8/skills/security-audit).
 
 Archify creates validated, interactive architecture, workflow, sequence, data-flow and lifecycle diagrams from repository evidence or system descriptions. Shared instructions route architecture requests through it while preserving `hexagonal-architecture` for applicable code-boundary decisions.
 
@@ -99,20 +102,15 @@ Exact revisions and licences are recorded in [third-party/sources.json](third-pa
 
 | Skill | Source |
 | --- | --- |
-| Archify | [tt-a1i/archify](https://github.com/tt-a1i/archify/tree/208acba8d412335185b2056fedf54b3405df43fb/archify) |
-| Animate | [emilkowalski/skills](https://github.com/emilkowalski/skills/tree/2d228630ba1446365f614a108cb8252f1feda202/skills/animate) |
-| Frontend Design | [anthropics/skills](https://github.com/anthropics/skills/tree/dbd4588f9e1033efb41dad4bef2f7947c8993d44/skills/frontend-design) |
-| Caveman | [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman/tree/bad48a0e1df55e05e3f52249afa35ecc1909ee76/skills/caveman) |
-| Ultracave (Caveman ultra mode) | [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman/tree/bad48a0e1df55e05e3f52249afa35ecc1909ee76/skills/ultracave) |
-| Megacave (Caveman Classical Chinese mode) | [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman/tree/bad48a0e1df55e05e3f52249afa35ecc1909ee76/skills/megacave) |
-| Ponytail | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail/tree/09c434ab73ca43761c5d8b0c5d341926c2fba710/skills/ponytail) |
-| Vercel React Best Practices | [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills/tree/063bee94c3f4df8453406c830b0a7df0f2860278/skills/react-best-practices) |
-| Web Design Guidelines | [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills/tree/063bee94c3f4df8453406c830b0a7df0f2860278/skills/web-design-guidelines) |
-| Vercel CLI | [vercel/vercel](https://github.com/vercel/vercel/tree/c628be7835e03a965b93e9cf9e2bd5ac2acbf5eb/skills/vercel-cli) |
-| Test-Driven Development | [obra/superpowers](https://github.com/obra/superpowers/tree/bb92a77741419a4ab5f06e711a283343f1ada0c3/skills/test-driven-development) |
-| Verification Before Completion | [obra/superpowers](https://github.com/obra/superpowers/tree/b36e0829c6d0140e93cfef2ca599b1b07d4a7797/skills/verification-before-completion) |
-| Requesting Code Review | [obra/superpowers](https://github.com/obra/superpowers/tree/bb92a77741419a4ab5f06e711a283343f1ada0c3/skills/requesting-code-review) |
-| Playwright Best Practices | [currents-dev/playwright-best-practices-skill](https://github.com/currents-dev/playwright-best-practices-skill/tree/283d5cbc5d11aac1abda058b16ad22c317d54dc0/playwright-best-practices) |
+| Archify | [tt-a1i/archify](https://github.com/tt-a1i/archify) |
+| Animate | [emilkowalski/skills](https://github.com/emilkowalski/skills) |
+| Frontend Design | [anthropics/skills](https://github.com/anthropics/skills) |
+| Caveman, Ultracave, Megacave | [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman) |
+| Ponytail | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) |
+| Vercel React Best Practices, Web Design Guidelines | [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) |
+| Vercel CLI | [vercel/vercel](https://github.com/vercel/vercel) |
+| Test-Driven Development, Verification Before Completion, Requesting Code Review | [obra/superpowers](https://github.com/obra/superpowers) |
+| Playwright Best Practices | [currents-dev/playwright-best-practices-skill](https://github.com/currents-dev/playwright-best-practices-skill) |
 
 ## Add or update a skill
 

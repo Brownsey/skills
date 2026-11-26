@@ -22,6 +22,12 @@ Read the clone's AGENTS.md before editing. Make changes in the clone so Git reco
 - The installer links both skill directories and migrates its old personal-skill links to the third-party location when applicable. Run it again after adding or relocating a skill. If Codex does not show changes, restart it and test in a fresh task.
 - Validate frontmatter and referenced resources, then try representative requests where practical. Distinguish structural validation from observing correct skill selection and behavior.
 
+## Review or refresh the catalogue
+
+- Use `third-party/sources.json` as the source of truth for pins. Compare each recorded directory with upstream at a verified commit. Keep the existing pin when its directory and licence match.
+- Inspect changed instructions, resources, and executable helpers before copying or installing. Check for renamed entrypoints, new dependencies, licence changes, and changes that conflict with local routing or permissions. Record the reason for retaining a pin when a change is unsuitable.
+- Verify each replacement against its complete upstream tree and update its manifest record and licence notice together. For original skills, fix verified routing, reference, or workflow issues in place. Prefer narrow changes over rewriting working instructions.
+
 ## Sync when requested
 
 Inspect Git status, the branch, and the remote before syncing. With a clean working tree and an upstream configured, use `git pull --ff-only`. If local edits or divergent commits prevent a straightforward update, preserve them and explain the specific issue rather than resetting or force-pushing.
